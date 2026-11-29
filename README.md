@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou José Diogo
 
-🎓 Estudante de **Engenharia de Software na Faculdade Descomplica**.
+🎓 Estudante de **Engenharia de Software na Universidade Descomplica**.
 
 💻 Já atuei com **montagem e manutenção de computadores** e continuo ampliando meus conhecimentos em tecnologia.
 
