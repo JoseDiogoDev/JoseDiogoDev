@@ -39,13 +39,11 @@
 
 ## 📚 Formação e conhecimentos
 
-- 🎓 Engenharia de Software — Faculdade Descomplica
-- 🧠 Programação e lógica de programação
-- 🤖 Inteligência Artificial e engenharia de prompt
-- 🐧 Linux, terminal e gerenciamento de processos
-- 🌐 Redes de computadores e endereçamento IP
+- 🎓 Engenharia de Software
+- 🤖 Inteligência Artificial
+- 🐧 Linux
+- 🌐 Redes de computadores
 - 🔐 Segurança da Informação
-- 🎨 Experiência do Usuário — UX
 - 🛠️ Montagem e manutenção de computadores
 
 ---
@@ -54,7 +52,7 @@
 
 - 📖 Aprimorando meus conhecimentos em programação
 - 🐍 Desenvolvendo projetos com Python
-- 🌐 Praticando HTML, CSS e JavaScript
+- 🌐 Praticando HTML, CSS, JavaScript e Python
 - 🤖 Explorando aplicações de IA e automação
 - 📁 Compartilhando minha evolução no GitHub
 
