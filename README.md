@@ -10,7 +10,7 @@
 
 ---
 
-## 💻 Tecnologias
+## 🛠️ Tecnologias
 
 <div align="center">
 
@@ -48,7 +48,7 @@
 
 ---
 
-## 🚀 Atualmente estou
+## ​⚡​​ Atualmente estou
 
 - 📖 Aprimorando meus conhecimentos em programação
 - 🐍 Desenvolvendo projetos com Python
@@ -58,8 +58,6 @@
 
 ---
 
-### 🚀 Aprendendo, desenvolvendo e transformando ideias em projetos!
-
-<img src="https://komarev.com/ghpvc/?username=JoseDiogoDev&color=blueviolet&style=flat-square&label=Visualizações+do+perfil" alt="Visualizações do perfil">
+### 🎯 Aprendendo, desenvolvendo e transformando ideias em projetos!
 
 </div>
