@@ -23,8 +23,6 @@
 
 </div>
 
----
-
 ## 🎯 Áreas de interesse
 
 - 💻 Desenvolvimento de Software
